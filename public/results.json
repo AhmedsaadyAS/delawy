@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-11-28T07:05:53.690052Z",
-  "records_total": 3340,
-  "success_rate": 95.7,
-  "success_count": 3195,
+  "generated_at": "2026-11-28T20:03:13.869025Z",
+  "records_total": 3460,
+  "success_rate": 95.1,
+  "success_count": 3291,
   "akamai_count": 0,
   "akamai_rate": 0.0,
   "http_429_count": 0,
   "latency_ms": {
     "median": 8105.0,
-    "p95": 10672.0,
-    "n": 3195
+    "p95": 10669.0,
+    "n": 3291
   },
   "by_strategy": {
     "A": {
-      "records": 1670,
-      "success_rate": 96.0,
+      "records": 1730,
+      "success_rate": 95.4,
       "akamai_rate": 0.0
     },
     "B": {
-      "records": 1670,
-      "success_rate": 95.3,
+      "records": 1730,
+      "success_rate": 94.8,
       "akamai_rate": 0.0
     }
   },
   "by_warp": {
     "False": {
-      "records": 540,
-      "success_rate": 75.7,
+      "records": 560,
+      "success_rate": 73.0,
       "akamai_rate": 0.0
     },
     "True": {
-      "records": 2800,
-      "success_rate": 99.5,
+      "records": 2900,
+      "success_rate": 99.4,
       "akamai_rate": 0.0
     }
   },
   "by_parser": {
     "embedded_payload": {
-      "records": 1592,
+      "records": 1640,
       "success_rate": 100.0,
       "akamai_rate": 0.0
     },
     "json_ld": {
-      "records": 1603,
+      "records": 1651,
       "success_rate": 100.0,
       "akamai_rate": 0.0
     }
@@ -79,7 +79,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:52:04.299830Z",
+      "ts": "2026-11-28T19:46:05.172465Z",
       "status": "ok"
     },
     {
@@ -91,7 +91,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:56:38.846599Z",
+      "ts": "2026-11-28T19:50:48.722183Z",
       "status": "ok"
     },
     {
@@ -103,7 +103,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:54:41.387608Z",
+      "ts": "2026-11-28T19:48:44.492063Z",
       "status": "ok"
     },
     {
@@ -115,7 +115,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:47:14.480166Z",
+      "ts": "2026-11-28T19:41:07.456354Z",
       "status": "ok"
     },
     {
@@ -127,7 +127,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:50:06.926628Z",
+      "ts": "2026-11-28T19:44:01.887458Z",
       "status": "ok"
     },
     {
@@ -139,19 +139,19 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:52:39.867558Z",
+      "ts": "2026-11-28T19:46:42.525814Z",
       "status": "ok"
     },
     {
       "sku": "N44665115A",
-      "last_price": 2177.15,
+      "last_price": 2129.3,
       "original_price": 3000.0,
       "seller": "4s",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:49:49.353077Z",
+      "ts": "2026-11-28T19:43:45.487566Z",
       "status": "ok"
     },
     {
@@ -163,19 +163,19 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:54:06.710658Z",
+      "ts": "2026-11-28T19:48:09.973727Z",
       "status": "ok"
     },
     {
       "sku": "N49988517A",
-      "last_price": 25599.0,
-      "original_price": 25599.0,
+      "last_price": 25149.0,
+      "original_price": 25149.0,
       "seller": "Radio Talaat",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:56:24.793842Z",
+      "ts": "2026-11-28T19:50:30.124075Z",
       "status": "ok"
     },
     {
@@ -199,7 +199,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:54:59.728011Z",
+      "ts": "2026-11-28T19:49:01.278747Z",
       "status": "ok"
     },
     {
@@ -211,7 +211,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:53:14.469607Z",
+      "ts": "2026-11-28T19:47:15.495148Z",
       "status": "ok"
     },
     {
@@ -223,7 +223,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:47:34.251614Z",
+      "ts": "2026-11-28T19:41:26.822419Z",
       "status": "ok"
     },
     {
@@ -235,7 +235,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:54:22.670923Z",
+      "ts": "2026-11-28T19:48:26.187520Z",
       "status": "ok"
     },
     {
@@ -259,7 +259,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:51:33.216154Z",
+      "ts": "2026-11-28T19:45:27.913021Z",
       "status": "ok"
     },
     {
@@ -288,14 +288,14 @@
     },
     {
       "sku": "N70068664V",
-      "last_price": 19280.0,
-      "original_price": 19280.0,
+      "last_price": 18670.0,
+      "original_price": 18670.0,
       "seller": "magic air",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:55:18.740179Z",
+      "ts": "2026-11-28T19:49:19.495443Z",
       "status": "ok"
     },
     {
@@ -307,7 +307,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:47:49.785895Z",
+      "ts": "2026-11-28T19:41:44.716562Z",
       "status": "ok"
     },
     {
@@ -319,7 +319,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:49:30.719138Z",
+      "ts": "2026-11-28T19:43:28.909469Z",
       "status": "ok"
     },
     {
@@ -331,7 +331,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:56:07.942972Z",
+      "ts": "2026-11-28T19:50:10.951705Z",
       "status": "ok"
     },
     {
@@ -343,7 +343,7 @@
       "parse_ok": false,
       "akamai_challenge": false,
       "parser_used": null,
-      "ts": "2026-11-28T07:00:04.305183Z",
+      "ts": "2026-11-28T19:54:25.275460Z",
       "status": "failed"
     },
     {
@@ -355,7 +355,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:48:36.303395Z",
+      "ts": "2026-11-28T19:42:36.253822Z",
       "status": "ok"
     },
     {
@@ -367,19 +367,19 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T07:00:21.851062Z",
+      "ts": "2026-11-28T19:54:45.640236Z",
       "status": "ok"
     },
     {
       "sku": "N70120304V",
-      "last_price": 3149.0,
-      "original_price": 3999.0,
-      "seller": "noon",
+      "last_price": 2988.0,
+      "original_price": 10000.0,
+      "seller": "Hubz Smart",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:50:56.976181Z",
+      "ts": "2026-11-28T19:44:50.575369Z",
       "status": "ok"
     },
     {
@@ -391,7 +391,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:56:56.028129Z",
+      "ts": "2026-11-28T19:51:04.368510Z",
       "status": "ok"
     },
     {
@@ -403,7 +403,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:46:41.526834Z",
+      "ts": "2026-11-28T19:40:31.930855Z",
       "status": "ok"
     },
     {
@@ -415,7 +415,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:59:12.076516Z",
+      "ts": "2026-11-28T19:53:29.822191Z",
       "status": "ok"
     },
     {
@@ -427,19 +427,19 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:57:14.469699Z",
+      "ts": "2026-11-28T19:51:23.033523Z",
       "status": "ok"
     },
     {
       "sku": "N70176702V",
-      "last_price": 6999.0,
+      "last_price": 7025.0,
       "original_price": 11749.0,
       "seller": "Beauty Home",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:52:56.768145Z",
+      "ts": "2026-11-28T19:46:59.907574Z",
       "status": "ok"
     },
     {
@@ -451,7 +451,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:55:51.641068Z",
+      "ts": "2026-11-28T19:49:54.110041Z",
       "status": "ok"
     },
     {
@@ -463,7 +463,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:52:22.100675Z",
+      "ts": "2026-11-28T19:46:25.358232Z",
       "status": "ok"
     },
     {
@@ -475,7 +475,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:51:48.396885Z",
+      "ts": "2026-11-28T19:45:46.390088Z",
       "status": "ok"
     },
     {
@@ -487,7 +487,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:57:33.171121Z",
+      "ts": "2026-11-28T19:51:40.894455Z",
       "status": "ok"
     },
     {
@@ -499,7 +499,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:50:24.594326Z",
+      "ts": "2026-11-28T19:44:17.019720Z",
       "status": "ok"
     },
     {
@@ -511,7 +511,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:48:05.628370Z",
+      "ts": "2026-11-28T19:42:01.703634Z",
       "status": "ok"
     },
     {
@@ -523,31 +523,31 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:55:34.178709Z",
+      "ts": "2026-11-28T19:49:38.472053Z",
       "status": "ok"
     },
     {
       "sku": "N70220997V",
-      "last_price": 102379.0,
+      "last_price": 99701.0,
       "original_price": 109270.0,
       "seller": "Lap-Tech",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:58:54.885052Z",
+      "ts": "2026-11-28T19:53:09.917478Z",
       "status": "ok"
     },
     {
       "sku": "N70221570V",
-      "last_price": 8650.0,
+      "last_price": 8555.0,
       "original_price": 10999.0,
       "seller": "noon",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:58:20.935046Z",
+      "ts": "2026-11-28T19:52:32.508389Z",
       "status": "ok"
     },
     {
@@ -559,19 +559,19 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:51:17.217954Z",
+      "ts": "2026-11-28T19:45:08.137562Z",
       "status": "ok"
     },
     {
       "sku": "N70250131V",
-      "last_price": 49485.0,
+      "last_price": 52383.0,
       "original_price": 55980.0,
       "seller": "Lap-Tech",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:59:27.962020Z",
+      "ts": "2026-11-28T19:53:48.310563Z",
       "status": "ok"
     },
     {
@@ -583,31 +583,31 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:58:36.644006Z",
+      "ts": "2026-11-28T19:52:51.566919Z",
       "status": "ok"
     },
     {
       "sku": "N70379182V",
-      "last_price": 11799.0,
+      "last_price": 9699.0,
       "original_price": 14199.0,
       "seller": "noon",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:57:48.945128Z",
+      "ts": "2026-11-28T19:51:57.136046Z",
       "status": "ok"
     },
     {
       "sku": "N70381038V",
-      "last_price": 44352.0,
-      "original_price": 44352.0,
+      "last_price": 43559.0,
+      "original_price": 43559.0,
       "seller": "Arab Business",
       "in_stock": true,
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:59:46.631492Z",
+      "ts": "2026-11-28T19:54:04.917463Z",
       "status": "ok"
     },
     {
@@ -619,7 +619,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:58:06.549560Z",
+      "ts": "2026-11-28T19:52:14.039748Z",
       "status": "ok"
     },
     {
@@ -631,7 +631,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:46:25.891795Z",
+      "ts": "2026-11-28T19:40:14.680480Z",
       "status": "ok"
     },
     {
@@ -679,7 +679,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:50:42.107989Z",
+      "ts": "2026-11-28T19:44:33.783973Z",
       "status": "ok"
     },
     {
@@ -691,7 +691,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:48:54.807442Z",
+      "ts": "2026-11-28T19:42:52.866710Z",
       "status": "ok"
     },
     {
@@ -703,7 +703,7 @@
       "parse_ok": false,
       "akamai_challenge": false,
       "parser_used": null,
-      "ts": "2026-11-28T06:53:30.536162Z",
+      "ts": "2026-11-28T19:47:35.323445Z",
       "status": "failed"
     },
     {
@@ -715,7 +715,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:46:57.855324Z",
+      "ts": "2026-11-28T19:40:48.882890Z",
       "status": "ok"
     },
     {
@@ -727,7 +727,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:49:13.730664Z",
+      "ts": "2026-11-28T19:43:11.145911Z",
       "status": "ok"
     },
     {
@@ -751,7 +751,7 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:48:20.241764Z",
+      "ts": "2026-11-28T19:42:17.606024Z",
       "status": "ok"
     },
     {
@@ -799,12 +799,12 @@
       "parse_ok": true,
       "akamai_challenge": false,
       "parser_used": "json_ld",
-      "ts": "2026-11-28T06:53:51.034564Z",
+      "ts": "2026-11-28T19:47:53.131242Z",
       "status": "ok"
     }
   ],
   "first_ts": "2026-11-16T14:48:49.798948Z",
-  "last_ts": "2026-11-28T07:05:38.232645Z",
+  "last_ts": "2026-11-28T20:02:58.734337Z",
   "decision": "go",
   "decision_reasons": []
 }
